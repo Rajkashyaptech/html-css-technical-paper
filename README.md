@@ -1,9 +1,5 @@
 # Technical Paper — HTML & CSS
 
-## Abstract
-- Succinct overview of HTML structure and semantics and CSS styling principles.
-- Focus: practical rules, key concepts, minimal code examples for common patterns.
-
 ## Key Takeaways
 - HTML defines document structure and meaning; CSS controls presentation.
 - Use semantic HTML for accessibility and CSS for separation of concerns.
@@ -40,10 +36,6 @@ Example (accessible form):
 <label for="email">Email</label>
 <input id="email" type="email" name="email" required>
 ```
-
-- Accessibility essentials:
-  - Use correct semantics and ARIA only when semantics are insufficient.
-  - Provide alt text for images, logical heading order, and keyboard-focusable controls.
 
 ## 2. CSS — Fundamentals
 
@@ -126,48 +118,12 @@ Example (preload):
 <link rel="preload" href="styles/critical.css" as="style">
 ```
 
-## 7. Accessibility (A11Y) Best Practices
-
-- Semantic HTML + meaningful link/button labels.
-- Ensure color contrast meets WCAG AA; don't rely on color alone to convey meaning.
-- Keyboard navigation: visible focus states, logical tab order.
-
-Quick checks:
-  - Run automated linters (axe, Lighthouse) and manual keyboard tests.
-
-## 8. Maintainable CSS Architecture
-
-- Strategies: BEM, utility-first (Tailwind), or component-scoped CSS (CSS Modules, Shadow DOM).
-- Keep selectors shallow; prefer class-based styles over element-heavy rules.
-- Use a design token system and a clear naming convention.
-
-## 9. Tooling & Workflow
-
-- Recommended tools:
-  - Preprocessors: use Sass for variables/mixins when helpful.
-  - PostCSS for autoprefixing and modern CSS transforms.
-  - Linters: `stylelint` and HTML validators.
-  - Build: bundle and minify via your existing pipeline (Vite/webpack/esbuild).
-
-## 10. Security & Edge Cases
-
-- Avoid inserting untrusted HTML via innerHTML; sanitize user content.
-- CSS cannot access files or system resources, but be mindful of leaking information via resource URLs.
-
-## 11. Minimal Checklist for Production
-
-- Semantic markup and clear heading hierarchy.
-- Responsive layouts with tested breakpoints.
-- Accessible labels, alt text, and keyboard support.
-- Optimized CSS delivery and images.
-- Linted and version-controlled styles.
-
 ## Conclusion
 - HTML and CSS together form the foundation of the web: structure + presentation.
 - Focus on semantics, accessibility, maintainability, and modern layout tools.
 - Keep CSS small, modular, and tokenized; prefer progressive enhancement and mobile-first design.
 
-## References & Further Reading
+## References
 - MDN Web Docs — HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
 - MDN Web Docs — CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
 - A11y Project: https://www.a11yproject.com/
